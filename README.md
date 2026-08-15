@@ -8,7 +8,7 @@ We propose LLMDT, an LLM-based dual-transformer framework for text-driven 3D hum
 
 ## Architecture
 
-This section presents the proposed LLM-Based Dual-Transformer (LLMDT) framework for scene-aware text-driven 3D human motion generation. The framework first employs an LLM to extract structured semantic information and ground interaction-relevant objects within the 3D scene. An object-centric representation is then constructed to encode local geometric context, followed by a trajectory transformer that predicts collision-free navigation paths. A trajectory sensor continuously captures dynamic scene occupancy along the predicted path, while a pose-aware dual transformer generates realistic and temporally consistent human motions through hierarchical coarse-to-fine motion refinement.
+This section presents the proposed LLM-Based Dual-Transformer (LLMDT) framework for scene-aware text-driven 3D human motion generation. The framework first employs an LLM to extract structured semantic information and ground interaction-relevant objects within the 3D scene. An object-centric representation is then constructed to encode local geometric context, followed by a trajectory transformer that predicts collision-free navigation paths. A trajectory sensor captures dynamic scene occupancy along the predicted path, while a pose-aware dual transformer generates realistic and temporally consistent human motions through hierarchical coarse-to-fine motion refinement.
 
 <img style="max-width: 100%;" src="https://github.com/swerizwan/llmdt/blob/main/resources/overview.png" alt="llmdt Overview">
 
